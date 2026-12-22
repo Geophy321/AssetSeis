@@ -4,13 +4,13 @@ A. GitHub (new repository, separate from your other sites)
  1. github.com > New repository > name AssetSeis > Public > Create.
  2. Upload index.html, og-image.png, README.md and CNAME (drag them in, top level) > Commit.
  3. Settings > Pages > Source: Deploy from a branch > main / (root) > Save.
- 4. Settings > Pages > Custom domain: assist.assertsize.net > Save.
+ 4. Settings > Pages > Custom domain: home.assetseis.net > Save.
  5. When the green DNS check passes: tick "Enforce HTTPS".
 
-B. DNS (where you manage assertsize.net, for example GoDaddy > DNS)
- Add one record:   Type CNAME | Name assist | Value geophy321.github.io | TTL 1 hour
+B. DNS (where you manage assetseis.net, for example GoDaddy > DNS)
+ Add one record:   Type CNAME | Name home | Value geophy321.github.io | TTL 1 hour
  (Value is your GitHub user name + .github.io, NOT the repository name.)
- Wait 10 minutes to a few hours, then open https://assist.assertsize.net
+ Wait 10 minutes to a few hours, then open https://home.assetseis.net
 
 Check: if the page shows 404, the CNAME file or the Pages setting is missing. If LinkedIn shows no
 preview image, open the address once in LinkedIn's Post Inspector.
